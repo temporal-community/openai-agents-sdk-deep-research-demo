@@ -41,6 +41,6 @@ def new_writer_agent():
     return Agent(
         name="WriterAgent",
         instructions=PROMPT,
-        model="o3-mini",
+        model="o3",
         output_type=ReportData,
     )
